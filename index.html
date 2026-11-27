@@ -1,0 +1,965 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Md Irshad Anwar: B.Tech CSE and IIT Madras BS Data Science. Research, internships, projects and verified credentials.">
+<title>Md Irshad Anwar</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Chakra+Petch:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+:root{
+  /* Layout: scroll-driven single page. A hero whose name changes width as you scroll, a floor grid and node
+     network that drift with the page, two scroll-linked marquee bands, a timeline that fills as you read.
+     Gold marks verified or top-grade items, ice-cyan marks systems and tech. One dark look by design. */
+  --ink:#050813;
+  --panel:#0b1327;
+  --panel2:#111c38;
+  --line:#1e2c52;
+  --text:#e6ecfc;
+  --muted:#97a7ce;
+  --ice:#63e6ff;
+  --gold:#e8c56b;
+  --f-display:'Anybody','Arial Black',system-ui,sans-serif;
+  --f-tech:'Chakra Petch',system-ui,sans-serif;
+  --f-body:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --f-mono:'JetBrains Mono',ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--ink);color:var(--text);font-family:var(--f-body);font-size:16px;line-height:1.65;margin:0;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:40}
+a{color:var(--ice);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+.wrap{width:100%;max-width:1200px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{text-wrap:balance;margin:0}
+
+/* scroll progress + cursor glow */
+.prog{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;height:3px;z-index:41;transform-origin:0 50%;transform:scaleX(var(--p,0));background:linear-gradient(90deg,var(--ice),var(--gold))}
+.glow{position:fixed;left:0;top:0;width:460px;height:460px;margin:-230px 0 0 -230px;border-radius:50%;background:radial-gradient(circle,rgba(99,230,255,.11),transparent 65%);pointer-events:none;z-index:1;mix-blend-mode:screen;opacity:0;transition:opacity .3s}
+.glow.on{opacity:1}
+
+/* org monograms (original badges, not official logos) */
+.lg{--h:200;display:inline-flex;align-items:center;justify-content:center;flex:none;min-width:2.5rem;height:2.5rem;padding:0 .4rem;border-radius:7px;font-family:var(--f-tech);font-weight:700;font-size:.66rem;letter-spacing:.06em;line-height:1;color:hsl(var(--h) 90% 80%);background:linear-gradient(135deg,hsl(var(--h) 70% 50% / .3),hsl(var(--h) 70% 30% / .12));border:1px solid hsl(var(--h) 80% 62% / .55);box-shadow:inset 0 0 12px hsl(var(--h) 80% 55% / .2)}
+.lg.sm{min-width:1.9rem;height:1.9rem;font-size:.54rem;border-radius:5px}
+
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(5,8,19,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:1.5rem;height:56px}
+.brand{font-family:var(--f-display);font-variation-settings:"wdth" 140,"wght" 900;font-size:1rem;letter-spacing:.03em;color:var(--text);white-space:nowrap}
+.brand span{color:var(--gold)}
+.links{display:flex;gap:.3rem;margin-left:auto;overflow-x:auto;white-space:nowrap;scrollbar-width:none;min-width:0}
+.links::-webkit-scrollbar{display:none}
+.links a{font-family:var(--f-tech);font-weight:500;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:.5rem .7rem;position:relative}
+.links a::after{content:"";position:absolute;left:.7rem;right:.7rem;bottom:.2rem;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:0 50%;transition:transform .3s}
+.links a:hover{color:var(--text);text-decoration:none}
+.links a.on{color:var(--text)}
+.links a.on::after{transform:scaleX(1)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(900px 480px at 78% 20%,rgba(99,230,255,.1),transparent 70%),radial-gradient(700px 420px at 10% 90%,rgba(232,197,107,.08),transparent 70%),var(--ink)}
+#net{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.floor{position:absolute;left:-25%;right:-25%;bottom:-6%;height:58%;pointer-events:none;background-image:linear-gradient(rgba(99,230,255,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(99,230,255,.22) 1px,transparent 1px);background-size:60px 60px;background-position:0 calc(var(--sy,0)*.6px);transform:perspective(520px) rotateX(66deg);transform-origin:50% 100%;-webkit-mask-image:linear-gradient(to top,#000 5%,transparent 80%);mask-image:linear-gradient(to top,#000 5%,transparent 80%);opacity:.6}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center;padding-block:clamp(3rem,8vw,6rem) clamp(4.5rem,9vw,7rem)}
+.hl{transform:translate3d(0,calc(var(--sy,0)*.14px),0)}
+.eyebrow{font-family:var(--f-tech);font-weight:500;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ice);display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold);display:inline-block;flex:none}
+h1{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(2.3rem,10.5vw,6.4rem);line-height:.94;margin-top:1.1rem;font-variation-settings:"wdth" var(--ww,150),"wght" var(--wt,850)}
+h1 .nm{display:block;--ww:150;font-variation-settings:"wdth" var(--ww),"wght" var(--wt,850);white-space:nowrap}
+h1 .out{color:transparent;-webkit-text-stroke:1.5px var(--ice)}
+.roll{margin-top:1.2rem;font-family:var(--f-tech);font-size:clamp(1rem,2.2vw,1.35rem);font-weight:500;color:var(--muted);letter-spacing:.04em}
+.roll b{color:var(--gold);font-weight:600;display:inline-block;transition:opacity .35s,translate .35s}
+.roll b.sw{opacity:0;translate:0 .4em}
+.lead{font-size:clamp(1rem,1.5vw,1.15rem);color:var(--muted);max-width:56ch;margin:1.3rem 0 0}
+.lead b{color:var(--text);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--f-tech);font-weight:600;font-size:.86rem;letter-spacing:.1em;text-transform:uppercase;padding:.8rem 1.2rem;border:1px solid var(--line);border-radius:3px;color:var(--text);background:rgba(17,28,56,.6);cursor:pointer;transition:transform .2s,border-color .2s,color .2s,background .2s}
+.btn:hover{text-decoration:none;border-color:var(--ice);color:var(--ice);transform:translateY(-2px)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#1a1405}
+.btn.gold:hover{background:#f4d98c;color:#1a1405}
+.hint{position:absolute;left:max(16px,env(safe-area-inset-left,0px));bottom:1.2rem;display:flex;align-items:center;gap:.8rem;font-family:var(--f-tech);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.hint::before{content:"";width:1px;height:34px;background:linear-gradient(var(--gold),transparent);animation:drip 1.8s ease-in-out infinite;transform-origin:50% 0}
+@keyframes drip{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+
+.readout{background:rgba(9,15,33,.8);border:1px solid var(--line);border-radius:6px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transform:perspective(900px) translate3d(0,calc(var(--sy,0)*-.06px),0) rotateY(calc(var(--px,0)*6deg)) rotateX(calc(var(--py,0)*-5deg));transition:transform .15s linear}
+.readout header{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 1rem;border-bottom:1px solid var(--line);font-family:var(--f-tech);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.readout header b{color:var(--gold);font-weight:600}
+.readout dl{margin:0;padding:.4rem 1rem 1rem;display:grid;gap:.85rem}
+.readout dl>div{display:grid;gap:.4rem;padding-top:.85rem;border-top:1px dashed var(--line)}
+.readout dl>div:first-child{border-top:0}
+.readout dt{font-family:var(--f-tech);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ice);font-weight:600}
+.readout dd{margin:0;font-size:.93rem;display:flex;gap:.75rem;align-items:center}
+.readout dd span:last-child{min-width:0}
+
+/* marquee bands */
+.band{overflow:hidden;border-bottom:1px solid var(--line);padding:1.1rem 0;background:var(--ink)}
+.track{display:flex;width:max-content;margin-left:-900px;gap:2.4rem;font-family:var(--f-display);font-variation-settings:"wdth" 135,"wght" 850;font-size:clamp(2rem,6.2vw,4.6rem);text-transform:uppercase;white-space:nowrap;line-height:1;will-change:transform}
+.track span.o{color:transparent;-webkit-text-stroke:1px var(--ice)}
+.track span.g{color:var(--gold)}
+.band.alt .track span{color:var(--muted)}
+.band.alt .track span.o{color:transparent;-webkit-text-stroke:1px var(--gold)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.stat{padding:1.8rem 1.2rem 1.8rem 0}
+.stat+.stat{padding-left:1.4rem;border-left:1px solid var(--line)}
+.stat b{display:block;font-family:var(--f-display);font-variation-settings:"wdth" 125,"wght" 850;font-size:clamp(2rem,5vw,3.6rem);color:var(--text);font-variant-numeric:tabular-nums;line-height:1}
+.stat b small{font-size:.5em;color:var(--gold);margin-left:.1em}
+.stat span{display:block;margin-top:.6rem;font-family:var(--f-tech);font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* sections */
+section{padding-block:clamp(3.2rem,7vw,6rem);border-bottom:1px solid var(--line);scroll-margin-top:62px}
+.sh{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem 2rem;margin-bottom:clamp(1.8rem,3vw,2.8rem)}
+.sh h2{font-family:var(--f-display);text-transform:uppercase;font-variation-settings:"wdth" 130,"wght" 850;font-size:clamp(1.9rem,5vw,3.6rem);line-height:.98;margin-top:.8rem}
+.sh p{margin:0;max-width:44ch;color:var(--muted);font-size:.95rem}
+
+/* reveal on scroll: starts visible-ish, never hidden */
+.js .rv{opacity:.35;translate:0 34px;transition:opacity .8s ease,translate .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+.js .rv.in{opacity:1;translate:0 0}
+@keyframes pop{from{opacity:.3;translate:0 18px}to{opacity:1;translate:0 0}}
+.pop{animation:pop .5s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0ms)}
+
+/* cards */
+.grid{display:grid;gap:1rem}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.4rem;overflow:hidden;min-width:0;transition:border-color .25s,transform .18s ease-out}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(280px circle at var(--mx,50%) var(--my,0%),rgba(99,230,255,.13),transparent 70%);opacity:0;transition:opacity .25s;pointer-events:none}
+.card:hover::before{opacity:1}
+.card:hover{border-color:#34508f}
+.card>*{position:relative}
+.badge{display:inline-block;font-family:var(--f-tech);font-weight:600;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:.25rem .6rem;border:1px solid currentColor;border-radius:2px}
+.b-j{color:var(--ice)}.b-c{color:var(--gold)}.b-o{color:var(--text)}
+.top{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+.card h3{font-family:var(--f-body);font-weight:700;font-size:1.1rem;line-height:1.35;margin-top:.9rem}
+.card .venue{font-family:var(--f-mono);font-size:.76rem;color:var(--muted);margin-top:.6rem;line-height:1.55}
+.card p{margin:.8rem 0 0;color:var(--muted);font-size:.94rem}
+.card p b{color:var(--text);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:1rem}
+.chip{font-family:var(--f-mono);font-size:.72rem;padding:.24rem .55rem;border-radius:2px;background:var(--panel2);color:#bccaea;border:1px solid transparent}
+.chip.hi{color:#1a1405;background:var(--gold);font-weight:500}
+.chip.ice{color:var(--ice);border-color:rgba(99,230,255,.35);background:transparent}
+.lk{display:inline-flex;gap:.4rem;margin-top:1rem;margin-right:1.1rem;font-family:var(--f-tech);font-weight:600;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase}
+.lk::after{content:"\2197"}
+.feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1.6rem 2.4rem;align-items:start}
+
+/* timeline */
+.tl{position:relative;list-style:none;margin:0;padding:0 0 0 1.6rem;border-left:1px solid var(--line);display:grid;gap:1.1rem}
+.tl::after{content:"";position:absolute;left:-1px;top:0;width:2px;height:var(--fill,0px);background:linear-gradient(var(--gold),var(--ice));box-shadow:0 0 12px rgba(232,197,107,.6)}
+.tl>li{position:relative;padding:1.2rem 1.3rem}
+.tl>li::before{content:"";position:absolute;left:calc(-1.6rem - 5px);top:1.7rem;width:9px;height:9px;border-radius:50%;background:var(--ink);border:2px solid var(--line);transition:background .3s,border-color .3s,box-shadow .3s;z-index:2}
+.tl>li.lit::before{background:var(--gold);border-color:var(--gold);box-shadow:0 0 12px var(--gold)}
+.tl .when{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.tl .org{display:flex;align-items:center;gap:.8rem;margin-top:.6rem}
+.tl .org h3{margin:0}
+.tl .role{color:var(--muted);font-size:.94rem;margin-top:.5rem}
+.tl ul{margin:.8rem 0 0;padding-left:1.1rem;color:var(--muted);font-size:.93rem}
+.tl ul li{padding:0;margin:.2rem 0}
+.sub{margin-top:2.4rem}
+.sub>h3{font-family:var(--f-tech);font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ice);font-weight:600}
+.mini{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:1rem}
+.mini .card{padding:1.1rem}
+.mini .card h3{margin-top:.8rem;font-size:1rem}
+
+/* projects */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.filters button{font-family:var(--f-tech);font-weight:600;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;padding:.55rem 1rem;border-radius:3px;background:transparent;color:var(--muted);border:1px solid var(--line);cursor:pointer;transition:all .2s}
+.filters button:hover{color:var(--text);border-color:#34508f}
+.filters button[aria-pressed="true"]{background:var(--ice);border-color:var(--ice);color:#04121a}
+#projects{grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}
+.proj .src{display:flex;align-items:center;gap:.7rem;min-height:1.9rem;font-family:var(--f-tech);font-weight:600;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.proj h3{margin-top:.8rem}
+.note{margin-top:1.4rem;color:var(--muted);font-size:.9rem}
+
+/* academics */
+.pair{display:grid;gap:.8rem;margin-bottom:1.4rem}
+.pair div{display:flex;align-items:center;gap:.9rem}
+.pair b{font-weight:600;display:block;line-height:1.3}
+.pair span.s{color:var(--muted);font-size:.88rem;display:block}
+.acad{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:2rem}
+.path{list-style:none;margin:0;padding:0}
+.path li{display:grid;grid-template-columns:5.8rem minmax(0,1fr);gap:1rem;padding:.95rem 0;border-bottom:1px dashed var(--line)}
+.path li:last-child{border-bottom:0}
+.path .d{font-family:var(--f-mono);font-size:.76rem;color:var(--gold);letter-spacing:.06em;text-transform:uppercase;padding-top:.15rem}
+.path b{font-weight:600;display:block}
+.path span.t{color:var(--muted);font-size:.92rem}
+.grades{display:grid;gap:.7rem}
+.gr{display:grid;grid-template-columns:3.4rem minmax(0,1fr) auto;gap:1rem;align-items:center;padding:.9rem 1rem;background:var(--panel);border:1px solid var(--line);border-radius:6px}
+.gr .l{font-family:var(--f-display);font-variation-settings:"wdth" 150,"wght" 900;font-size:2rem;text-align:center;line-height:1}
+.gr.s .l{color:var(--gold)}
+.gr.a .l{color:var(--ice)}
+.gr b{font-weight:600;display:block;line-height:1.35}
+.gr small{font-family:var(--f-mono);font-size:.72rem;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+.gr.s{border-color:rgba(232,197,107,.5)}
+
+/* credentials */
+.cgroups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.cgroups .card h3{font-family:var(--f-tech);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ice);font-weight:600;margin:0 0 .9rem}
+.cgroups ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.cgroups li{font-size:.93rem;padding-left:1rem;position:relative;line-height:1.45}
+.cgroups li::before{content:"";position:absolute;left:0;top:.65em;width:5px;height:1px;background:var(--gold)}
+.cgroups li em{font-style:normal;color:var(--gold);font-family:var(--f-mono);font-size:.78rem}
+.rank{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin-top:1.1rem}
+.rank div{border:1px solid var(--line);border-radius:4px;padding:.7rem .5rem;text-align:center;background:var(--panel2)}
+.rank b{display:block;font-family:var(--f-display);font-variation-settings:"wdth" 120,"wght" 850;font-size:1.4rem;color:var(--gold);font-variant-numeric:tabular-nums;line-height:1.2}
+.rank span{font-family:var(--f-tech);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.skills .card{padding:1.2rem}
+.skills h3{font-family:var(--f-tech);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;margin:0}
+.skills .chips{margin-top:.8rem}
+
+/* community */
+.lst{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.8rem}
+.lst li{padding-left:1.1rem;position:relative;color:var(--muted);font-size:.94rem}
+.lst li::before{content:"";position:absolute;left:0;top:.65em;width:6px;height:6px;background:var(--ice);transform:rotate(45deg)}
+.lst li b{color:var(--text);font-weight:600}
+.lst.gold li::before{background:var(--gold)}
+.tier{font-family:var(--f-tech);font-weight:600;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ice);display:block;margin:0 0 .25rem}
+
+/* contact */
+.contact{position:relative;overflow:hidden}
+.contact h2{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(2rem,8.6vw,5.6rem);line-height:.98;margin-top:1rem;font-variation-settings:"wdth" var(--cw,110),"wght" 850}
+.contact h2 span{display:block;white-space:nowrap}
+.contact h2 .g{color:var(--gold)}
+.contact p{color:var(--muted);max-width:52ch;margin:1.4rem 0 0}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;margin-top:1.8rem}
+.mail code{font-family:var(--f-mono);font-size:clamp(.9rem,2vw,1.15rem);padding:.7rem 1rem;border:1px solid var(--line);border-radius:3px;background:var(--panel);user-select:all;overflow-wrap:anywhere}
+footer{padding-block:1.6rem;color:var(--muted);font-family:var(--f-tech);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 2rem}
+
+/* verification */
+.vf{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--f-tech);font-weight:600;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(232,197,107,.5);padding:.3rem .65rem;border-radius:3px;transition:background .2s,color .2s}
+.vf::after{content:"\2197"}
+.vf:hover{background:var(--gold);color:#1a1405;text-decoration:none}
+.ev{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.lst li .ev{margin-top:.5rem}
+.vtop{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1rem;margin-bottom:1.6rem}
+.vcount b{display:block;font-family:var(--f-display);font-variation-settings:"wdth" 130,"wght" 850;font-size:clamp(2.6rem,6vw,4.2rem);color:var(--gold);line-height:1;font-variant-numeric:tabular-nums}
+.vcount p{margin-top:.6rem}
+.vlist{display:grid;gap:.6rem}
+.vrow{display:grid;grid-template-columns:minmax(0,1.5fr) auto minmax(0,1.2fr);gap:.7rem 1.4rem;align-items:center;padding:1rem 1.2rem;background:var(--panel);border:1px solid var(--line);border-radius:6px;transition:border-color .25s}
+.vrow:hover{border-color:#34508f}
+.vrow b{display:block;font-weight:600;line-height:1.35}
+.vrow .s{display:block;color:var(--muted);font-size:.88rem}
+.vl{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:flex-end}
+.nl{font-family:var(--f-mono);font-size:.74rem;color:var(--muted)}
+@media (max-width:860px){.vtop{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:700px){.vrow{grid-template-columns:minmax(0,1fr);justify-items:start}.vl{justify-content:flex-start}}
+
+@media (hover:none){.glow{display:none}.readout{transition:none}}
+@media (max-width:1040px){
+  .g3,.skills,.cgroups{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mini{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .acad{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr)}
+  .hl{transform:none}
+  .feature{grid-template-columns:minmax(0,1fr)}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat:nth-child(3){padding-left:0;border-left:0}
+  .stat:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (max-width:640px){
+  .g2,.g3,.skills,.cgroups,.mini{grid-template-columns:minmax(0,1fr)}
+  .brand{display:none}
+  .links{margin-left:0}
+  .links a{padding:.5rem .55rem}
+  .path li{grid-template-columns:4.8rem minmax(0,1fr)}
+  .gr{grid-template-columns:2.8rem minmax(0,1fr)}
+  .gr small{grid-column:2}
+  .tl{padding-left:1.1rem}
+  .tl>li::before{left:calc(-1.1rem - 5px)}
+  .tl>li{padding:1rem}
+  .cta .btn{flex:1 1 auto;justify-content:center}
+  .hint{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .js .rv{opacity:1;translate:0 0;transition:none}
+  .hint::before{animation:none}
+  .floor{background-position:0 0}
+}
+</style>
+
+<div class="prog" id="prog" aria-hidden="true"></div>
+<div class="glow" id="glow" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top">IRSHAD<span>.</span>ANWAR</a>
+    <div class="links" id="links">
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#academics">Academics</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#verify">Verify</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="floor" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hl">
+      <div class="eyebrow"><i></i>Computer Science &amp; Engineering &times; IIT Madras Data Science</div>
+      <h1 id="name" aria-label="Md. Irshad Anwar"><span class="nm">Md.</span><span class="nm">Irshad</span><span class="nm out">Anwar</span></h1>
+      <div class="roll">I work on <b id="roll">healthcare ML</b></div>
+      <p class="lead"><b>I build machine learning and generative AI systems, then write up what they show.</b> Healthcare prediction, optimisation and low-resource language QA have each led to a paper. Five industry internships and a Stanford classroom turned the theory into shipped work.</p>
+      <div class="cta">
+        <a class="btn gold" href="#research">Read the research</a>
+        <a class="btn" href="#verify">Verify everything</a>
+        <a class="btn" href="https://www.linkedin.com/in/md-irshad-anwar-8b88a9232/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <aside class="readout" aria-label="Profile summary">
+      <header><span>Profile readout</span><b>&#9679; Active</b></header>
+      <dl>
+        <div><dt>B.Tech</dt><dd><span class="lg" style="--h:265">AS</span><span>Computer Science and Engineering, All Saints' College of Technology, Bhopal</span></dd></div>
+        <div><dt>BS, IIT Madras</dt><dd><span class="lg" style="--h:195">IITM</span><span>Data Science and Applications, now at Degree level. Diplomas in Programming and Data Science completed June 2026.</span></dd></div>
+        <div><dt>Now</dt><dd><span class="lg" style="--h:155">IN</span><span>Data Science with Generative AI Intern, Innomatics Research Labs, since Nov 2025</span></dd></div>
+        <div><dt>Focus</dt><dd><span>Healthcare ML &middot; Optimisation &middot; NLP &middot; GenAI</span></dd></div>
+      </dl>
+    </aside>
+  </div>
+  <div class="hint">Scroll</div>
+</header>
+
+<div class="band" aria-hidden="true"><div class="track" data-dir="-1"><div style="display:contents"><span>Healthcare ML</span><span class="o">Generative AI</span><span class="g">Optimisation</span><span class="o">NLP</span></div></div></div>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat rv"><b><span data-n="5">5</span></b><span>Industry internships</span></div>
+    <div class="stat rv" style="--d:80ms"><b><span data-n="3">3</span><small>+1</small></b><span>Papers + oral presentation</span></div>
+    <div class="stat rv" style="--d:160ms"><b><span data-n="2">2</span></b><span>IIT Madras diplomas completed</span></div>
+    <div class="stat rv" style="--d:240ms"><b><span data-n="13">13</span></b><span>Projects built</span></div>
+  </div>
+</div>
+
+<section id="research">
+  <div class="wrap">
+    <div class="sh rv">
+      <div>
+        <div class="eyebrow">Research</div>
+        <h2>Papers and talks</h2>
+      </div>
+      <p>Journal articles, a conference paper and an oral presentation, labelled by what each one is.</p>
+    </div>
+    <div class="grid g2">
+      <article class="card feature rv">
+        <div>
+          <span class="badge b-j">Journal article</span>
+          <h3>Intelligent Pallet Optimization: Enhancing Warehouse Efficiency with Machine Learning Approach</h3>
+          <div class="venue">International Journal of Innovative Science and Research Technology (IJISRT)<br>Volume 10, Issue 8 &middot; August 2025</div>
+          <p>Compares five optimisation methods on warehouse pallet placement. <b>Linear Programming performed best overall in the evaluated setting.</b></p>
+          <div class="ev"><a class="vf" href="https://lnkd.in/gVDQdCMV" target="_blank" rel="noopener">Publication</a><a class="vf" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=34qPOpoAAAAJ&amp;cstart=300&amp;pagesize=100&amp;citation_for_view=34qPOpoAAAAJ:r7QigD7TRWAC" target="_blank" rel="noopener">Google Scholar</a></div>
+        </div>
+        <div>
+          <div class="venue" style="margin-top:0">Methods compared</div>
+          <div class="chips">
+            <span class="chip">Genetic Algorithm</span>
+            <span class="chip">Particle Swarm Optimization</span>
+            <span class="chip">Simulated Annealing</span>
+            <span class="chip">Ant Colony Optimization</span>
+            <span class="chip hi">Linear Programming</span>
+          </div>
+        </div>
+      </article>
+      <article class="card rv">
+        <span class="badge b-j">Journal article</span>
+        <h3>Few-Shot Question Answering in Low-Resource Languages using Model-Agnostic Meta-Learning (MAML)</h3>
+        <div class="venue">Journal of Global Research in Electronics &amp; Communication</div>
+        <div class="chips"><span class="chip">NLP</span><span class="chip">Meta-Learning</span><span class="chip">Multilingual QA</span><span class="chip">Low-resource languages</span><span class="chip">MAML</span></div>
+        <div class="ev"><a class="vf" href="https://jgrec.info/index.php/jgrec/article/view/134/149" target="_blank" rel="noopener">Journal page</a><a class="vf" href="https://lnkd.in/dYUunhKe" target="_blank" rel="noopener">Paper link</a></div>
+      </article>
+      <article class="card rv" style="--d:100ms">
+        <span class="badge b-c">Conference paper</span>
+        <h3>Improving Diabetes Diagnosis: A Study on Machine Learning and Model Fine-Tuning</h3>
+        <div class="venue">2nd International Conference on Artificial Intelligence for Innovations in Healthcare Industries (IS-ICAIHI 2025)</div>
+        <div class="chips"><span class="chip">Healthcare ML</span><span class="chip">Model fine-tuning</span></div>
+        <div class="ev"><a class="vf" href="https://ieeexplore.ieee.org/document/11403560" target="_blank" rel="noopener">IEEE Xplore page</a><a class="vf" href="https://lnkd.in/dV9pccKv" target="_blank" rel="noopener">Paper link</a></div>
+      </article>
+      <article class="card rv" style="grid-column:1/-1">
+        <div class="top"><span class="lg" style="--h:195">IITM</span><span class="badge b-o">Oral presentation</span></div>
+        <h3>Investigating the Generalization Performance of Machine Learning Model for Diabetes Prediction across Diverse Population Demographics</h3>
+        <div class="venue">All India Research Scholar Summit 2024 (AIRSS), IIT Madras &middot; with co-author MD Tahseen Equbal</div>
+        <p>Presented as a technical oral presentation at IIT Madras. An e-certificate was issued for the presentation.</p>
+        <div class="ev"><a class="vf" href="https://www.linkedin.com/posts/md-irshad-anwar-8b88a9232_airss-iitmadras-research-share-7191155478620471296-SEXu/" target="_blank" rel="noopener">E-certificate</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="band alt" aria-hidden="true"><div class="track" data-dir="1"><div style="display:contents"><span class="o">IIT Madras</span><span>B.Tech CSE</span><span class="o">Data Science</span><span>Research</span></div></div></div>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sh rv">
+      <div>
+        <div class="eyebrow">Experience</div>
+        <h2>Internships and roles</h2>
+      </div>
+      <p>Newest first. Certificates are collected in the <a href="https://github.com/23f1000996/Certificates" target="_blank" rel="noopener">public repository</a>.</p>
+    </div>
+    <ol class="tl" id="tl">
+      <li class="card rv">
+        <div class="when">Nov 2025 &ndash; present</div>
+        <div class="org"><span class="lg" style="--h:155">IN</span><h3>Innomatics Research Labs</h3></div>
+        <div class="role">Data Science with Generative AI Intern</div>
+        <ul><li>Artificial intelligence, machine learning and generative AI, with applied technical projects.</li><li>Structured curriculum covering Python problem solving, advanced exploratory analysis and statistics, Flask, MLOps, and generative AI with LangChain, RAG and LangGraph. Currently enrolled and progressing.</li></ul>
+        <div class="ev"><a class="vf" href="https://www.linkedin.com/posts/md-irshad-anwar-8b88a9232_offer-letter-ugcPost-7397268603231903746-v1bP/" target="_blank" rel="noopener">Offer letter</a></div>
+      </li>
+      <li class="card rv">
+        <div class="when">Apr 2024 &ndash; May 2024</div>
+        <div class="org"><span class="lg" style="--h:40">TSF</span><h3>The Sparks Foundation</h3></div>
+        <div class="role">Data Science and Business Analytics Intern</div>
+        <ul><li>Global Terrorism Analysis: data preparation in Python with Pandas and NumPy, exploratory analysis and machine learning.</li><li>Tableau dashboards that turn patterns into actionable insights.</li></ul>
+        <div class="ev"><a class="vf" href="https://www.linkedin.com/posts/md-irshad-anwar-8b88a9232_datascience-businessanalytics-internship-ugcPost-7191161319683678208-Rv1M/" target="_blank" rel="noopener">Certificate</a><a class="vf" href="https://github.com/23f1000996/EDA-on-Global-Terrorism" target="_blank" rel="noopener">Project code</a></div>
+      </li>
+      <li class="card rv">
+        <div class="when">Oct 2023 &ndash; Sep 2024</div>
+        <div class="org"><span class="lg" style="--h:330">IO</span><h3>Ioncure Tech Pvt. Ltd.</h3></div>
+        <div class="role">Data Science Researcher</div>
+        <ul><li>Healthcare data analysis and epilepsy prediction, including medical data preprocessing.</li><li>Logistic Regression, Random Forest and K-Nearest Neighbours, with model optimisation and evaluation.</li><li>Research into personalised medication response prediction.</li></ul>
+        <div class="ev"><a class="vf" href="https://www.linkedin.com/posts/md-irshad-anwar-8b88a9232_certificate-ugcPost-7244967673665617921-CjWU/" target="_blank" rel="noopener">Certificate</a></div>
+      </li>
+      <li class="card rv">
+        <div class="when">Sep 2023 &ndash; Oct 2023</div>
+        <div class="org"><span class="lg" style="--h:15">PW</span><h3>PhysicsWallah</h3></div>
+        <div class="role">Business Data Analyst</div>
+        <ul><li>Amazon Sales Data Analysis: cleaning in Excel, imputation in Python, exploratory analysis.</li><li>Tableau dashboards, sales performance insights and project documentation.</li></ul>
+        <div class="ev"><a class="vf" href="https://www.linkedin.com/posts/md-irshad-anwar-8b88a9232_internship-experience-letter-ugcPost-7120712673851301888-AJcz/" target="_blank" rel="noopener">Experience letter</a><a class="vf" href="https://github.com/23f1000996/Amazon-Sales-Data-Analysis" target="_blank" rel="noopener">Project code</a></div>
+      </li>
+      <li class="card rv">
+        <div class="when">Sep 2023 &ndash; Oct 2023</div>
+        <div class="org"><span class="lg" style="--h:220">PT</span><h3>Pantech.AI</h3></div>
+        <div class="role">Data Analytics Intern / Python Intern</div>
+        <ul><li>COVID-19 detection from X-ray images using a CNN.</li><li>Tag identification using NLP.</li><li>Python, Excel, SQL, MongoDB, Tableau, Power BI, machine learning and deep learning.</li></ul>
+        <div class="ev"><a class="vf" href="https://github.com/23f1000996/Certificates/blob/5412fa8d56227780a1d261d282b16f79bd5b3d88/Data%20Analytics%20Internship%20(Pantech%20Prolabs%20India%20Pvt.%20Ltd.)/Pantech%20university%20.pdf" target="_blank" rel="noopener">Certificate PDF</a></div>
+      </li>
+    </ol>
+
+    <div class="sub">
+      <h3 class="rv">Roles, simulations and training</h3>
+      <div class="mini">
+        <article class="card rv"><div class="top"><span class="lg" style="--h:100">TF</span><span class="badge b-c">Ambassador role</span></div><h3>IIT Bombay Techfest</h3><p>College Ambassador, Gold Medal. Social media campaigns, trend analysis, event coordination, workshops and STEM outreach.</p><div class="ev"><a class="vf" href="https://www.linkedin.com/posts/md-irshad-anwar-8b88a9232_techfest-iitbombay-socialmediamarketing-share-7194420050512998402-oj65/" target="_blank" rel="noopener">Award post</a><a class="vf" href="https://github.com/23f1000996/Certificates" target="_blank" rel="noopener">Repo folder</a></div></article>
+        <article class="card rv" style="--d:80ms"><div class="top"><span class="lg" style="--h:235">KPMG</span><span class="badge b-j">Job simulation</span></div><h3>KPMG AU Data Analytics</h3><p>Completed on Forage.</p><div class="ev"><a class="vf" href="https://www.theforage.com/completion-certificates/KPMG%20AU/m7W4GMqeT3bh9Nb2c_KPMG%20AU_zywDnRZkHmKP6FKsq_1696005163300_completion_certificate.pdf" target="_blank" rel="noopener">Certificate</a></div></article>
+        <article class="card rv" style="--d:160ms"><div class="top"><span class="lg" style="--h:5">EXL</span><span class="badge b-o">Training</span></div><h3>EXL &amp; American India Foundation</h3><p>Data Analytics Programme.</p><div class="ev"><a class="vf" href="https://github.com/23f1000996/Certificates" target="_blank" rel="noopener">Repo folder</a></div></article>
+        <article class="card rv" style="--d:240ms"><div class="top"><span class="lg" style="--h:285">ACN</span><span class="badge b-o">Training</span></div><h3>Accenture and Coding Blocks</h3><p>Accenture programme credentials and a Coding Blocks DSA course.</p><div class="ev"><a class="vf" href="https://www.theforage.com/completion-certificates/Accenture%20North%20America/hzmoNKtzvAzXsEqx8_Accenture%20North%20America_zywDnRZkHmKP6FKsq_1696107834087_completion_certificate.pdf" target="_blank" rel="noopener">Accenture</a><a class="vf" href="https://github.com/23f1000996/Certificates" target="_blank" rel="noopener">Coding Blocks</a></div></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="sh rv">
+      <div>
+        <div class="eyebrow">Projects</div>
+        <h2>Things I built</h2>
+      </div>
+      <p>Thirteen projects across GenAI, machine learning, analytics and web development. Filter by type.</p>
+    </div>
+    <div class="filters rv" id="filters" role="group" aria-label="Filter projects"></div>
+    <div class="grid" id="projects"></div>
+    <p class="note">Source code is on <a href="https://github.com/Irshadanwar" target="_blank" rel="noopener">github.com/Irshadanwar</a>.</p>
+  </div>
+</section>
+
+<section id="academics">
+  <div class="wrap">
+    <div class="sh rv">
+      <div>
+        <div class="eyebrow">Academics</div>
+        <h2>Two degrees in parallel</h2>
+      </div>
+      <p>A B.Tech in Computer Science and Engineering alongside the four-year IIT Madras BS in Data Science and Applications.</p>
+    </div>
+    <div class="pair rv">
+      <div><span class="lg" style="--h:265">AS</span><span><b>B.Tech, Computer Science and Engineering</b><span class="s">All Saints' College of Technology, Bhopal</span></span></div>
+      <div><span class="lg" style="--h:195">IITM</span><span><b>BS, Data Science and Applications</b><span class="s">Indian Institute of Technology Madras &middot; Jan 2023 to Dec 2027</span></span></div>
+    </div>
+    <div class="acad">
+      <ol class="path rv">
+        <li><span class="d">Jan 2023</span><div><b>Joined IIT Madras BS</b><span class="t">Data Science and Applications, a four-year programme running to December 2027.</span></div></li>
+        <li><span class="d">Foundation</span><div><b>Foundation Certificate</b><span class="t">Entry level of the programme.</span></div></li>
+        <li><span class="d">Jun 2026</span><div><b>Diploma in Programming</b><span class="t">Completed.</span></div></li>
+        <li><span class="d">Jun 2026</span><div><b>Diploma in Data Science</b><span class="t">Completed.</span></div></li>
+        <li><span class="d">Now</span><div><b>Degree level</b><span class="t">All four IIT Madras course projects completed: EasyInvite, Vehicle Parking App V1, the Modern Application Development II project and the Machine Learning Practice project.</span></div></li>
+      </ol>
+      <div>
+        <div class="grades" aria-label="Highest grades">
+          <div class="gr s rv"><span class="l">S</span><b>Business Data Management</b><small>SEP 2024</small></div>
+          <div class="gr s rv" style="--d:70ms"><span class="l">S</span><b>Software Engineering</b><small>MAY 2026</small></div>
+          <div class="gr a rv" style="--d:140ms"><span class="l">A</span><b>Software Testing</b><small>MAY 2026</small></div>
+          <div class="gr a rv" style="--d:210ms"><span class="l">A</span><b>AI: Search Methods for Problem Solving</b><small>MAY 2026</small></div>
+          <div class="gr a rv" style="--d:280ms"><span class="l">A</span><b>Strategies for Professional Growth</b><small>MAY 2026</small></div>
+          <div class="gr a rv" style="--d:350ms"><span class="l">A</span><b>English II</b><small>MAY 2024</small></div>
+        </div>
+        <p class="note">Showing the S and A grades only. The full record is on the official electronic progress card dated 30 September 2026, which can be verified with its QR code.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="credentials">
+  <div class="wrap">
+    <div class="sh rv">
+      <div>
+        <div class="eyebrow">Credentials</div>
+        <h2>Certificates and badges</h2>
+      </div>
+      <p>Collected in one place so anyone can check them: <a href="https://github.com/23f1000996/Certificates" target="_blank" rel="noopener">github.com/23f1000996/Certificates</a></p>
+    </div>
+    <div class="cgroups" id="certs"></div>
+
+    <div class="sub">
+      <h3 class="rv">International programmes</h3>
+      <div class="grid g3" style="margin-top:1rem">
+        <article class="card rv">
+          <div class="top"><span class="lg" style="--h:350">SU</span><span class="badge b-c">Stanford &middot; 2025</span></div>
+          <h3>Code in Place</h3>
+          <p>Python with Stanford's programme, then a student-teacher role through TeachNow with a live teaching and debugging session. Final project: <b>GPT Code Buddy</b>.</p>
+          <a class="lk" href="https://lnkd.in/geupA9SK" target="_blank" rel="noopener">Project</a><a class="lk" href="https://lnkd.in/g3XjtiBZ" target="_blank" rel="noopener">Live demo</a><a class="lk" href="https://lnkd.in/gkzAtWtu" target="_blank" rel="noopener">GitHub</a><a class="lk" href="https://lnkd.in/gEhetGYn" target="_blank" rel="noopener">Certificate</a>
+        </article>
+        <article class="card rv" style="--d:90ms">
+          <div class="top"><span class="lg" style="--h:210">GC</span><span class="badge b-j">Google Cloud</span></div>
+          <h3>Gen AI Academy</h3>
+          <p>Hands-on work with Vertex AI, Gemini APIs, Imagen, Streamlit, multimodal RAG and prompt engineering.</p>
+          <div class="chips"><span class="chip">Vertex AI</span><span class="chip">Gemini</span><span class="chip">Imagen</span><span class="chip">Multimodal RAG</span></div>
+        </article>
+        <article class="card rv" style="--d:180ms">
+          <div class="top"><span class="lg" style="--h:35">AWS</span><span class="badge b-o">AI &amp; ML Scholarship</span></div>
+          <h3>DeepRacer</h3>
+          <p>Reported leaderboard rankings in the DeepRacer challenge.</p>
+          <div class="rank"><div><b data-n="263">263</b><span>India</span></div><div><b data-n="412">412</b><span>Asia Pacific</span></div><div><b data-n="1087">1087</b><span>World</span></div></div>
+          <a class="lk" href="https://lnkd.in/gw7jWDxe" target="_blank" rel="noopener">Repository</a>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="verify">
+  <div class="wrap">
+    <div class="sh rv">
+      <div>
+        <div class="eyebrow">Verification</div>
+        <h2>Check every claim</h2>
+      </div>
+      <p>Each item links to the certificate, letter, publication page or code that backs it. Filter by type.</p>
+    </div>
+    <div class="vtop">
+      <article class="card rv">
+        <div class="top"><span class="lg" style="--h:150">GH</span><span class="badge b-c">Central repository</span></div>
+        <h3>Certificates repository</h3>
+        <p>Certificate PDFs for internships, courses, volunteering and the Techfest gold medal, sorted into one folder per programme.</p>
+        <div class="ev"><a class="vf" href="https://github.com/23f1000996/Certificates" target="_blank" rel="noopener">Open repository</a></div>
+      </article>
+      <article class="card vcount rv" style="--d:90ms">
+        <b id="vcount">26</b>
+        <p>items open straight to their evidence. IIT Madras certificates are issued by the institute, and the official progress card carries a QR code for verification.</p>
+      </article>
+    </div>
+    <div class="filters rv" id="vfilters" role="group" aria-label="Filter evidence"></div>
+    <div class="vlist" id="vlist"></div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="sh rv">
+      <div>
+        <div class="eyebrow">Toolkit</div>
+        <h2>Technical skills</h2>
+      </div>
+    </div>
+    <div class="skills" id="skillgrid"></div>
+  </div>
+</section>
+
+<section id="community">
+  <div class="wrap">
+    <div class="sh rv">
+      <div>
+        <div class="eyebrow">Community and awards</div>
+        <h2>Beyond the classroom</h2>
+      </div>
+    </div>
+    <div class="grid g2">
+      <article class="card rv">
+        <span class="badge b-c">Awards and achievements</span>
+        <ul class="lst gold">
+          <li><b>Gold Medal</b>, IIT Bombay Techfest College Ambassador</li>
+          <li><b>Kaggle Notebook Expert</b></li>
+          <li><b>Four-star Python coder</b> on HackerRank</li>
+          <li><b>94.48%</b> on the Scaler Python skill assessment</li>
+          <li><b>S grades</b> at IIT Madras in Business Data Management and Software Engineering</li>
+          <li>Research publications and conference presentations</li>
+          <li>IIT Madras Diplomas in Programming and Data Science</li>
+        </ul>
+      </article>
+      <article class="card rv" style="--d:100ms">
+        <span class="badge b-j">Leadership and community</span>
+        <ul class="lst">
+          <li><span class="tier">Certificate on record</span><b>Pawzz Foundation NGO</b> volunteering, and the <b>IIT Bombay Techfest</b> ambassador role<span class="ev"><a class="vf" href="https://github.com/23f1000996/Certificates" target="_blank" rel="noopener">Pawzz NGO folder</a><a class="vf" href="https://www.linkedin.com/posts/md-irshad-anwar-8b88a9232_techfest-iitbombay-socialmediamarketing-share-7194420050512998402-oj65/" target="_blank" rel="noopener">Techfest post</a></span></li>
+          <li><span class="tier">Programme participation</span><b>Stanford TeachNow</b> student-teacher, and volunteering at the <b>Google Cloud Gen AI Exchange Bootcamp</b> in Kolkata<span class="ev"><a class="vf" href="https://lnkd.in/gEhetGYn" target="_blank" rel="noopener">Stanford certificate</a><a class="vf" href="https://www.linkedin.com/posts/md-irshad-anwar-8b88a9232_googlecloud-generativeai-genai-share-7333557600208203776-TOdI/" target="_blank" rel="noopener">Bootcamp certificate</a></span></li>
+          <li><span class="tier">Self-led</span>Peer mentoring and technical education, Python learning resources and GitHub contributions, and the <b>AI By IITian</b> educational initiative<span class="ev"><a class="vf" href="https://www.youtube.com/@aibyiitian" target="_blank" rel="noopener">AI By IITian</a><a class="vf" href="https://github.com/Irshadanwar" target="_blank" rel="noopener">GitHub</a></span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="track" data-dir="-1"><div style="display:contents"><span class="g">Open to roles</span><span class="o">Data Science</span><span>Machine Learning</span><span class="o">Generative AI</span></div></div></div>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h2 id="cta-h"><span>Let's build</span><span class="g">something</span><span>useful.</span></h2>
+    <p>Open to data science, machine learning and generative AI roles. The fastest way to reach me is email.</p>
+    <div class="mail">
+      <code id="email">anwarirshad18@gmail.com</code>
+      <button class="btn gold" id="copy" type="button">Copy email</button>
+    </div>
+    <div class="cta">
+      <a class="btn" href="https://www.linkedin.com/in/md-irshad-anwar-8b88a9232/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/Irshadanwar" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://github.com/23f1000996/Certificates" target="_blank" rel="noopener">Certificates</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Md. IRSHAD ANWAR &middot; 2026</span>
+    <span>B.Tech CSE, All Saints' College of Technology, Bhopal &middot; BS Data Science, IIT Madras</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var fine=window.matchMedia("(hover:hover) and (pointer:fine)").matches;
+  var doc=document.documentElement;
+  function $(s,r){return (r||document).querySelector(s)}
+  function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+
+  /* ---------- reveal on scroll ---------- */
+  var io=null;
+  if("IntersectionObserver" in window){
+    io=new IntersectionObserver(function(en){
+      en.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}});
+    },{rootMargin:"0px 0px -8% 0px",threshold:.08});
+  }
+  function watch(el){if(io&&!reduce){io.observe(el)}else{el.classList.add("in")}}
+
+  /* ---------- project data ---------- */
+  var P=[
+    {t:"GPT Code Buddy",c:"genai",s:"Stanford Code in Place 2025",b:["SU",350],d:"Final project of the Stanford programme, built in Python and shipped with a live demo.",k:["Python","GPT"],l:[["Live demo","https://lnkd.in/g3XjtiBZ"],["GitHub","https://lnkd.in/gkzAtWtu"]]},
+    {t:"AI Code Reviewer",c:"genai",s:"Independent",d:"Code review assistant powered by the Gemini API with a Streamlit interface.",k:["Gemini API","Streamlit","Python"],l:[["Repository","https://github.com/23f1000996/AI_Code_Reviewer"]]},
+    {t:"AI Chef Assistant",c:"genai",s:"Independent",d:"Cooking assistant application powered by Gemini.",k:["Gemini","Python"]},
+    {t:"Intelligent Pallet Optimization",c:"ml",s:"Published research",d:"Five optimisation methods compared on warehouse pallet placement. Linear Programming performed best overall in the evaluated setting.",k:["Genetic Algorithm","PSO","Simulated Annealing","ACO","Linear Programming"],l:[["Paper","https://lnkd.in/gVDQdCMV"]]},
+    {t:"Diabetes Prediction",c:"ml",s:"Research",d:"Machine learning for diabetes diagnosis, covering model fine-tuning and generalisation across population demographics. Basis of a conference paper and an IIT Madras oral presentation.",k:["Python","Model evaluation","Healthcare ML"],l:[["Paper","https://lnkd.in/dV9pccKv"]]},
+    {t:"Epilepsy Prediction Research",c:"ml",s:"Ioncure Tech",b:["IO",330],d:"Epilepsy prediction from preprocessed medical data, with models tuned and evaluated against each other.",k:["Logistic Regression","Random Forest","KNN"]},
+    {t:"COVID-19 Detection from X-Ray",c:"ml",s:"Pantech.AI internship",b:["PT",220],d:"Convolutional neural network that classifies chest X-ray images.",k:["CNN","Deep Learning","Python"]},
+    {t:"Tag Identification using NLP",c:"ml",s:"Pantech.AI internship",b:["PT",220],d:"Natural language processing model for identifying tags in text.",k:["NLP","Python"]},
+    {t:"Global Terrorism EDA",c:"analytics",s:"The Sparks Foundation",b:["TSF",40],d:"Exploratory analysis and modelling of global terrorism data, with Tableau dashboards that surface patterns.",k:["Pandas","NumPy","Tableau","ML"],l:[["Repository","https://github.com/23f1000996/EDA-on-Global-Terrorism"]]},
+    {t:"Amazon Sales Data Analysis",c:"analytics",s:"PhysicsWallah",b:["PW",15],d:"Cleaned and imputed sales data, explored performance and reported business insights.",k:["Excel","Python","Tableau","EDA"],l:[["Repository","https://github.com/23f1000996/Amazon-Sales-Data-Analysis"]]},
+    {t:"Young Mug Café Sales Analysis",c:"analytics",s:"Independent",d:"Sales analysis for a café business.",k:["Data analysis"],l:[["Repository","https://github.com/23f1000996/Capstone_Project-BDM"]]},
+    {t:"EasyInvite",c:"analytics",s:"IIT Madras, Business Data Management",b:["IITM",195],d:"Course project for Business Data Management, the course in which I earned an S grade.",k:["Business analytics"]},
+    {t:"Vehicle Parking Application V1",c:"web",s:"IIT Madras, Modern Application Development I",b:["IITM",195],d:"Parking management web app with separate admin and user roles, a relational database and templated pages.",k:["Python","Flask","Jinja2","SQLite","Bootstrap"]}
+  ];
+  var CATS=[["all","All"],["genai","GenAI"],["ml","ML & research"],["analytics","Analytics"],["web","Web apps"]];
+  var grid=$("#projects"),fl=$("#filters");
+  function render(cat,first){
+    var list=P.filter(function(p){return cat==="all"||p.c===cat});
+    grid.innerHTML=list.map(function(p,i){
+      var links=(p.l||[]).map(function(x){return '<a class="lk" href="'+x[1]+'" target="_blank" rel="noopener">'+esc(x[0])+'</a>'}).join("");
+      var badge=p.b?'<span class="lg sm" style="--h:'+p.b[1]+'">'+esc(p.b[0])+'</span>':'';
+      return '<article class="card proj '+(first?'rv':'pop')+'" style="--d:'+((i%3)*80)+'ms"><div class="src">'+badge+'<span>'+esc(p.s)+'</span></div><h3>'+esc(p.t)+'</h3><p>'+esc(p.d)+'</p><div class="chips">'+p.k.map(function(k){return '<span class="chip ice">'+esc(k)+'</span>'}).join("")+'</div>'+links+'</article>';
+    }).join("");
+    if(first){$$(".rv",grid).forEach(watch)}
+  }
+  fl.innerHTML=CATS.map(function(c,i){return '<button type="button" data-c="'+c[0]+'" aria-pressed="'+(i===0)+'">'+esc(c[1])+'</button>'}).join("");
+  fl.addEventListener("click",function(e){
+    var b=e.target.closest("button");if(!b)return;
+    $$("button",fl).forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+    render(b.dataset.c,false);
+  });
+  render("all",true);
+
+  /* ---------- credentials ---------- */
+  var C=[
+    ["IIT Madras",["Diploma in Programming","Diploma in Data Science","Foundation Certificate"]],
+    ["Cloud and GenAI",["Udacity Generative AI Nanodegree","Google Cloud Gen AI Academy","Prompt Design in Vertex AI","Google Cloud technical badges","Simplilearn: Introduction to Cloud Computing"]],
+    ["Data and ML",["Microsoft Career Essentials in Data Analysis","Internshala Data Science Programme with NSDC","Simplilearn: Machine Learning Using Python","Kaggle Python course"]],
+    ["Coding assessments",["HackerRank Python (Basic)","HackerRank SQL (Intermediate)","HackerRank SQL (Advanced)","Scaler Python skill assessment <em>94.48%</em>","Coding Blocks DSA"]],
+    ["Industry programmes",["KPMG AU Data Analytics Job Simulation (Forage)","Accenture programme credentials","EXL &amp; American India Foundation Data Analytics","Pantech Prolabs Data Analytics Internship","PhysicsWallah","Pawzz NGO"]],
+    ["Institutions and events",["ISRO: AI/ML for Geodata Analysis","ISRO 145th IIRS Outreach Programme: LiDAR Remote Sensing","IBM Z Day 2024","NISM-SEBI Investor Certification","IIT Bombay Techfest College Ambassador (Gold)"]]
+  ];
+  $("#certs").innerHTML=C.map(function(g,i){
+    return '<article class="card rv" style="--d:'+((i%3)*80)+'ms"><h3>'+g[0]+'</h3><ul>'+g[1].map(function(x){return '<li>'+x+'</li>'}).join("")+'</ul></article>';
+  }).join("");
+
+  /* ---------- skills ---------- */
+  var S=[
+    ["Programming",["Python","Java","JavaScript","SQL"]],
+    ["Data science",["Pandas","NumPy","Statistics","Probability","EDA"]],
+    ["Machine learning",["Supervised learning","Model evaluation","CNN","NLP","Predictive modelling"]],
+    ["Generative AI",["Gemini API","GPT integrations","Prompt engineering","RAG","Vertex AI"]],
+    ["Data analytics",["Excel","Tableau","Power BI"]],
+    ["Databases",["PostgreSQL","SQLite","MongoDB","SQLAlchemy"]],
+    ["Web development",["Flask","HTML","CSS","Bootstrap","Jinja2"]],
+    ["Cloud and deployment",["Google Cloud","Vertex AI","Streamlit","Cloud Run"]],
+    ["Tools",["Git","GitHub","Kaggle","Linux"]]
+  ];
+  $("#skillgrid").innerHTML=S.map(function(g,i){
+    return '<article class="card rv" style="--d:'+((i%3)*80)+'ms"><h3>'+g[0]+'</h3><div class="chips">'+g[1].map(function(x){return '<span class="chip">'+x+'</span>'}).join("")+'</div></article>';
+  }).join("");
+
+  /* ---------- verification directory ---------- */
+  var LIP="https://www.linkedin.com/posts/md-irshad-anwar-8b88a9232_",REPO="https://github.com/23f1000996/Certificates",GH="https://github.com/23f1000996/";
+  var SCH="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=34qPOpoAAAAJ&cstart=300&pagesize=100&citation_for_view=34qPOpoAAAAJ:r7QigD7TRWAC";
+  var V=[
+    ["Internships","Data Science with Generative AI Intern","Innomatics Research Labs","Offer letter",[["LinkedIn post",LIP+"offer-letter-ugcPost-7397268603231903746-v1bP/"]]],
+    ["Internships","Data Science Researcher","Ioncure Tech Pvt. Ltd.","Certificate",[["LinkedIn post",LIP+"certificate-ugcPost-7244967673665617921-CjWU/"]]],
+    ["Internships","Data Science and Business Analytics Intern","The Sparks Foundation","Certificate",[["LinkedIn post",LIP+"datascience-businessanalytics-internship-ugcPost-7191161319683678208-Rv1M/"]]],
+    ["Internships","Business Data Analyst","PhysicsWallah","Experience letter",[["LinkedIn post",LIP+"internship-experience-letter-ugcPost-7120712673851301888-AJcz/"],["Repo folder",REPO]]],
+    ["Internships","Data Analytics Intern / Python Intern","Pantech.AI","Certificate",[["Certificate PDF",GH+"Certificates/blob/5412fa8d56227780a1d261d282b16f79bd5b3d88/Data%20Analytics%20Internship%20(Pantech%20Prolabs%20India%20Pvt.%20Ltd.)/Pantech%20university%20.pdf"]]],
+    ["Research","Intelligent Pallet Optimization","IJISRT, Vol. 10, Issue 8, August 2025","Journal article",[["Publication","https://lnkd.in/gVDQdCMV"],["Google Scholar",SCH]]],
+    ["Research","Few-Shot QA in Low-Resource Languages (MAML)","Journal of Global Research in Electronics & Communication","Journal article",[["Journal page","https://jgrec.info/index.php/jgrec/article/view/134/149"],["Paper link","https://lnkd.in/dYUunhKe"]]],
+    ["Research","Improving Diabetes Diagnosis","IS-ICAIHI 2025","Conference paper",[["IEEE Xplore page","https://ieeexplore.ieee.org/document/11403560"],["Paper link","https://lnkd.in/dV9pccKv"]]],
+    ["Research","Diabetes prediction across demographics, oral presentation","AIRSS 2024, IIT Madras","E-certificate",[["LinkedIn post",LIP+"airss-iitmadras-research-share-7191155478620471296-SEXu/"]]],
+    ["Academic","Diploma in Programming, June 2026","IIT Madras","Diploma certificate",[],"Issued by IIT Madras"],
+    ["Academic","Diploma in Data Science, June 2026","IIT Madras","Diploma certificate",[],"Issued by IIT Madras"],
+    ["Academic","Foundation Certificate","IIT Madras","Foundation certificate",[],"Issued by IIT Madras"],
+    ["Academic","Official progress card, 30 September 2026","IIT Madras","Progress card",[],"Verify with the QR code on the card"],
+    ["Projects","GPT Code Buddy","Stanford Code in Place 2025","Project, demo and code",[["Project","https://lnkd.in/geupA9SK"],["Live demo","https://lnkd.in/g3XjtiBZ"],["GitHub","https://lnkd.in/gkzAtWtu"]]],
+    ["Projects","AI Code Reviewer","Independent","Repository",[["Repository",GH+"AI_Code_Reviewer"]]],
+    ["Projects","Amazon Sales Data Analysis","PhysicsWallah","Repository",[["Repository",GH+"Amazon-Sales-Data-Analysis"]]],
+    ["Projects","Global Terrorism EDA","The Sparks Foundation","Repository",[["Repository",GH+"EDA-on-Global-Terrorism"]]],
+    ["Projects","Young Mug Café Sales Analysis","Independent","Repository",[["Repository",GH+"Capstone_Project-BDM"]]],
+    ["Projects","AWS DeepRacer work","AWS AI & ML Scholarship","Repository",[["Repository","https://lnkd.in/gw7jWDxe"]]],
+    ["Projects","All other code","GitHub","Profile",[["github.com/Irshadanwar","https://github.com/Irshadanwar"]]],
+    ["Certifications","Stanford Code in Place 2025","Stanford","Certificate",[["Certificate","https://lnkd.in/gEhetGYn"]]],
+    ["Certifications","Accenture programme","Accenture, via Forage","Completion certificate",[["Certificate","https://www.theforage.com/completion-certificates/Accenture%20North%20America/hzmoNKtzvAzXsEqx8_Accenture%20North%20America_zywDnRZkHmKP6FKsq_1696107834087_completion_certificate.pdf"]]],
+    ["Certifications","Data Analytics Job Simulation","KPMG AU, via Forage","Completion certificate",[["Certificate","https://www.theforage.com/completion-certificates/KPMG%20AU/m7W4GMqeT3bh9Nb2c_KPMG%20AU_zywDnRZkHmKP6FKsq_1696005163300_completion_certificate.pdf"]]],
+    ["Certifications","Data Structures and Algorithms","Coding Blocks","Certificate",[["Repo folder",REPO]]],
+    ["Certifications","Career Essentials in Data Analysis","Microsoft","Certificate",[["Repo folder",REPO]]],
+    ["Certifications","Data Analytics Programme","EXL and American India Foundation","Certificate",[["Repo folder",REPO]]],
+    ["Volunteering and awards","Volunteer","Pawzz Foundation (NGO)","Volunteering certificate",[["Repo folder",REPO]]],
+    ["Volunteering and awards","Volunteer, Gen AI Exchange Bootcamp, Kolkata","Google Cloud","Volunteering certificate",[["LinkedIn post",LIP+"googlecloud-generativeai-genai-share-7333557600208203776-TOdI/"]]],
+    ["Volunteering and awards","College Ambassador, Gold Medal","IIT Bombay Techfest","Award",[["LinkedIn post",LIP+"techfest-iitbombay-socialmediamarketing-share-7194420050512998402-oj65/"],["Repo folder",REPO]]]
+  ];
+  var vl=$("#vlist"),vfl=$("#vfilters");
+  var VC=["All"].concat(V.reduce(function(a,r){if(a.indexOf(r[0])<0)a.push(r[0]);return a},[]));
+  function vrender(cat,first){
+    var list=V.filter(function(r){return cat==="All"||r[0]===cat});
+    vl.innerHTML=list.map(function(r,i){
+      var ls=r[4].length?r[4].map(function(x){return '<a class="vf" href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+'</a>'}).join(""):'<span class="nl">'+esc(r[5]||"")+'</span>';
+      return '<div class="vrow '+(first?'rv':'pop')+'" style="--d:'+((i%4)*60)+'ms"><div><b>'+esc(r[1])+'</b><span class="s">'+esc(r[2])+'</span></div><span class="chip">'+esc(r[3])+'</span><div class="vl">'+ls+'</div></div>';
+    }).join("");
+  }
+  vfl.innerHTML=VC.map(function(c,i){return '<button type="button" data-c="'+esc(c)+'" aria-pressed="'+(i===0)+'">'+esc(c)+'</button>'}).join("");
+  vfl.addEventListener("click",function(e){
+    var b=e.target.closest("button");if(!b)return;
+    $$("button",vfl).forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+    vrender(b.dataset.c,false);
+  });
+  vrender("All",true);
+  $("#vcount").textContent=V.filter(function(r){return r[4].length}).length;
+
+  $$(".rv").forEach(function(el){if(!el.classList.contains("in")&&!el.closest("#projects"))watch(el)});
+
+  /* ---------- marquee tracks: repeat the text ---------- */
+  var tracks=$$(".track");
+  tracks.forEach(function(t){var inner=t.innerHTML;t.innerHTML=inner+inner+inner+inner+inner});
+
+  /* ---------- counters (final value is already in the HTML) ---------- */
+  var cio=null;
+  function count(el){
+    var n=+el.dataset.n,t0=null;
+    function step(t){
+      if(t0===null)t0=t;
+      var p=Math.min(1,(t-t0)/1100),e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(n*e);
+      if(p<1)requestAnimationFrame(step);else el.textContent=n;
+    }
+    requestAnimationFrame(step);
+  }
+  if("IntersectionObserver" in window&&!reduce){
+    cio=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){count(e.target);cio.unobserve(e.target)}})},{threshold:.6});
+    $$("[data-n]").forEach(function(el){cio.observe(el)});
+  }
+
+  /* ---------- scrollspy ---------- */
+  var links=$$("#links a"),map={};
+  links.forEach(function(a){map[a.getAttribute("href").slice(1)]=a});
+  if("IntersectionObserver" in window){
+    var sio=new IntersectionObserver(function(en){
+      en.forEach(function(e){
+        if(e.isIntersecting){
+          links.forEach(function(a){a.classList.remove("on")});
+          var a=map[e.target.id];if(a){a.classList.add("on");
+            var box=$("#links");if(box&&box.scrollWidth>box.clientWidth){box.scrollTo({left:a.offsetLeft-24,behavior:"smooth"})}}
+        }
+      });
+    },{rootMargin:"-45% 0px -50% 0px"});
+    ["research","experience","projects","academics","credentials","verify","contact"].forEach(function(id){var s=document.getElementById(id);if(s)sio.observe(s)});
+  }
+
+  /* ---------- copy email ---------- */
+  var btn=$("#copy"),em=$("#email");
+  btn.addEventListener("click",function(){
+    var txt=em.textContent.trim();
+    function done(){btn.textContent="Copied";setTimeout(function(){btn.textContent="Copy email"},1800)}
+    function fallback(){
+      var r=document.createRange();r.selectNodeContents(em);
+      var s=window.getSelection();s.removeAllRanges();s.addRange(r);
+      btn.textContent="Press Ctrl+C";setTimeout(function(){btn.textContent="Copy email"},2400);
+    }
+    try{navigator.clipboard.writeText(txt).then(done,fallback)}catch(e){fallback()}
+  });
+
+  /* ---------- rotating focus word ---------- */
+  var words=["healthcare ML","generative AI apps","optimisation models","NLP systems","data dashboards"],wi=0,rollEl=$("#roll");
+  if(!reduce){
+    setInterval(function(){
+      rollEl.classList.add("sw");
+      setTimeout(function(){wi=(wi+1)%words.length;rollEl.textContent=words[wi];rollEl.classList.remove("sw")},350);
+    },2400);
+  }
+
+  /* ---------- scroll-driven layer ---------- */
+  var hero=$("#top"),names=$$("#name .nm"),prog=$("#prog"),tl=$("#tl"),tlItems=tl?$$(":scope > li",tl):[],cth=$("#cta-h");
+  var ticking=false;
+  function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+  function update(){
+    ticking=false;
+    var sy=window.scrollY||window.pageYOffset||0,vh=window.innerHeight;
+    var max=Math.max(1,doc.scrollHeight-vh);
+    prog.style.setProperty("--p",clamp(sy/max,0,1).toFixed(4));
+    if(reduce)return;
+    var hh=hero.offsetHeight;
+    if(sy<hh*1.3){
+      hero.style.setProperty("--sy",sy.toFixed(0));
+      var hp=clamp(sy/(hh*.85),0,1);
+      names.forEach(function(n,i){n.style.setProperty("--ww",Math.max(58,150-98*hp*(1+i*.25)).toFixed(0))});
+    }
+    tracks.forEach(function(t){
+      var r=t.parentElement.getBoundingClientRect();
+      if(r.bottom<-50||r.top>vh+50)return;
+      var dir=+t.dataset.dir||-1;
+      t.style.transform="translate3d("+(dir*(r.top-vh/2)*.7).toFixed(1)+"px,0,0)";
+    });
+    if(tl){
+      var r2=tl.getBoundingClientRect();
+      var fill=clamp(vh*.6-r2.top,0,r2.height);
+      tl.style.setProperty("--fill",fill.toFixed(0)+"px");
+      tlItems.forEach(function(li){li.classList.toggle("lit",li.offsetTop+30<fill)});
+    }
+    if(cth){
+      var r3=cth.getBoundingClientRect();
+      var cp=clamp(1-(r3.top-vh*.25)/(vh*.6),0,1);
+      cth.style.setProperty("--cw",(70+80*cp).toFixed(0));
+    }
+  }
+  function req(){if(!ticking){ticking=true;requestAnimationFrame(update)}}
+  window.addEventListener("scroll",req,{passive:true});
+  window.addEventListener("resize",req);
+  update();
+
+  /* ---------- pointer layer: glow, hero parallax, weight, card tilt ---------- */
+  if(fine&&!reduce){
+    var glow=$("#glow"),nameEl=$("#name"),tiltEl=null,gx=0,gy=0,gt=false;
+    document.addEventListener("pointermove",function(e){
+      gx=e.clientX;gy=e.clientY;glow.classList.add("on");
+      if(!gt){gt=true;requestAnimationFrame(function(){gt=false;glow.style.transform="translate3d("+gx+"px,"+gy+"px,0)"})}
+      var c=e.target.closest&&e.target.closest(".card");
+      if(tiltEl&&tiltEl!==c){tiltEl.style.transform="";tiltEl=null}
+      if(c){
+        var r=c.getBoundingClientRect();
+        c.style.setProperty("--mx",(e.clientX-r.left)+"px");
+        c.style.setProperty("--my",(e.clientY-r.top)+"px");
+        if(!c.classList.contains("feature")&&c.parentElement.id!=="tl"&&r.width<620){
+          var px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;
+          c.style.transform="perspective(800px) rotateX("+(-py*5).toFixed(2)+"deg) rotateY("+(px*6).toFixed(2)+"deg)";
+          tiltEl=c;
+        }
+      }
+    });
+    document.addEventListener("pointerleave",function(){glow.classList.remove("on");if(tiltEl){tiltEl.style.transform="";tiltEl=null}});
+    hero.addEventListener("pointermove",function(e){
+      var r=hero.getBoundingClientRect();
+      var nx=(e.clientX-r.left)/r.width*2-1,ny=(e.clientY-r.top)/r.height*2-1;
+      hero.style.setProperty("--px",nx.toFixed(3));
+      hero.style.setProperty("--py",ny.toFixed(3));
+      nameEl.style.setProperty("--wt",(800+nx*100).toFixed(0));
+    });
+    hero.addEventListener("pointerleave",function(){hero.style.setProperty("--px",0);hero.style.setProperty("--py",0)});
+  }
+
+  /* ---------- hero network (drifts with scroll) ---------- */
+  var cv=$("#net"),cx=cv.getContext("2d");
+  var w=0,h=0,pts=[],m={x:-999,y:-999},visible=true;
+  function size(){
+    var r=hero.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,2);
+    w=r.width;h=r.height;cv.width=w*d;cv.height=h*d;cx.setTransform(d,0,0,d,0,0);
+    var n=Math.round(Math.min(95,Math.max(26,w*h/15000)));
+    pts=[];for(var i=0;i<n;i++)pts.push({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.28,vy:(Math.random()-.5)*.28,g:Math.random()<.1,z:.4+Math.random()*.9});
+    draw(false);
+  }
+  function draw(step){
+    cx.clearRect(0,0,w,h);
+    var sy=(window.scrollY||0),L=125,i,j,a,b,dx,dy,dd,ay,by;
+    for(i=0;i<pts.length;i++){
+      a=pts[i];
+      if(step){
+        a.x+=a.vx;a.y+=a.vy;
+        if(a.x<0||a.x>w)a.vx*=-1;
+        if(a.y<0||a.y>h)a.vy*=-1;
+        dx=m.x-a.x;dy=m.y-a.y;dd=Math.sqrt(dx*dx+dy*dy);
+        if(dd<160&&dd>1){a.x+=dx/dd*.35;a.y+=dy/dd*.35}
+      }
+      ay=a.y-sy*.18*a.z;
+      for(j=i+1;j<pts.length;j++){
+        b=pts[j];by=b.y-sy*.18*b.z;dx=a.x-b.x;dy=ay-by;dd=Math.sqrt(dx*dx+dy*dy);
+        if(dd<L){cx.strokeStyle="rgba(99,230,255,"+(0.24*(1-dd/L)).toFixed(3)+")";cx.lineWidth=1;cx.beginPath();cx.moveTo(a.x,ay);cx.lineTo(b.x,by);cx.stroke()}
+      }
+      dx=m.x-a.x;dy=m.y-ay;dd=Math.sqrt(dx*dx+dy*dy);
+      if(dd<170){cx.strokeStyle="rgba(232,197,107,"+(0.5*(1-dd/170)).toFixed(3)+")";cx.beginPath();cx.moveTo(a.x,ay);cx.lineTo(m.x,m.y);cx.stroke()}
+    }
+    for(i=0;i<pts.length;i++){
+      a=pts[i];ay=a.y-sy*.18*a.z;
+      cx.fillStyle=a.g?"rgba(232,197,107,.95)":"rgba(99,230,255,.8)";
+      cx.beginPath();cx.arc(a.x,ay,a.g?2.4:1.6,0,6.2832);cx.fill();
+    }
+  }
+  function loop(){if(visible)draw(true);requestAnimationFrame(loop)}
+  size();
+  var rt;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(size,150)});
+  if(!reduce){
+    if(fine){
+      hero.addEventListener("pointermove",function(e){var r=hero.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top});
+      hero.addEventListener("pointerleave",function(){m.x=-999;m.y=-999});
+    }
+    if("IntersectionObserver" in window){new IntersectionObserver(function(en){visible=en[0].isIntersecting}).observe(hero)}
+    loop();
+  }
+})();
+</script>
+
+</body>
+</html>
